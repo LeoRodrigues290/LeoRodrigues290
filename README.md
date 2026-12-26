@@ -1,11 +1,14 @@
-Full-stack engineer working with Laravel, PHP, React and TypeScript. I focus on ERP and payment integrations.
+I build the software companies run on, and I fix what slows them down.
 
-I have more than 8 years of development experience. I live in Brazil (UTC-3) and run [Inky Digital](https://inkydigital.com.br/), a software company that builds custom systems and integrations.
+For the past 8 years, I have turned spreadsheets, manual work and outdated software into systems that teams can rely on.
 
-- Connecting online stores, ERPs and payment providers
-- Handling webhooks, retries and duplicate events
-- Building web applications and internal dashboards
-- Building WordPress and WooCommerce plugins
+- **Automate operations** that still depend on spreadsheets and repetitive tasks
+- **Modernize legacy systems** and move them to the cloud
+- **Connect systems** so nobody has to type the same data twice
+- **Build custom software** around the way each company works
+- **Put AI to work** in daily tasks where it saves real time
+
+I lead engineering at [Inky Digital](https://inkydigital.com.br/), where I solve these problems for growing companies.
 
 ### Dev Skills
 
